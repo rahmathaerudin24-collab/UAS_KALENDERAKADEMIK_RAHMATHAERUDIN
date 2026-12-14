@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Informasi kalender akademik Universitas Pamulang Kampus Serang"
+    />
+    <title>Kalender Akademik UNPAM Serang</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container bar">
+        <h1 class="logo">📅 Kalender Akademik</h1>
+        <button id="menuBtn" aria-label="Menu">☰</button>
+        <nav id="mainNav">
+          <a href="#beranda">Beranda</a>
+          <a href="#kalender">Kalender</a>
+          <a href="#form">Agenda Saya</a>
+          <a href="#kontak">Kontak</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section id="beranda" class="hero">
+        <div class="container">
+          <h2>Jadwal Perkuliahan, Ujian &amp; Libur Akademik</h2>
+          <p>
+            Pantau seluruh agenda penting kampus Semester Ganjil 2026/2027 dalam
+            satu tempat, lalu catat pengingat pribadi Anda.
+          </p>
+          <div class="stats">
+            <div>
+              <strong id="statTotal">0</strong><span>Agenda Kampus</span>
+            </div>
+            <div><strong id="statMine">0</strong><span>Agenda Saya</span></div>
+            <div>
+              <strong id="statNext">-</strong><span>Agenda Terdekat Saya</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="kalender" class="container">
+        <h2>Kalender Akademik</h2>
+        <p id="ajaxMsg" class="msg info">Memuat data...</p>
+        <div class="tools">
+          <input type="search" id="search" placeholder="Cari agenda..." />
+          <div id="filters">
+            <button class="chip active" data-kat="semua">Semua</button>
+            <button class="chip" data-kat="Perkuliahan">Perkuliahan</button>
+            <button class="chip" data-kat="Ujian">Ujian</button>
+            <button class="chip" data-kat="Libur">Libur</button>
+            <button class="chip" data-kat="Administrasi">Administrasi</button>
+          </div>
+        </div>
+        <div class="admin-bar">
+          <button id="btnTambah" class="btn-add">
+            ＋ Tambah Agenda Kampus
+          </button>
+          <button id="btnReset" class="btn-reset">↺ Reset ke Data Awal</button>
+        </div>
+        <div id="cards" class="cards"></div>
+      </section>
+
+      <section id="form" class="container">
+        <h2>Tambah Agenda Pribadi</h2>
+        <div class="grid2">
+          <form id="agendaForm" novalidate>
+            <label for="nama">Nama <span class="req">*</span></label>
+            <input type="text" id="nama" />
+            <label for="email">Email <span class="req">*</span></label>
+            <input type="email" id="email" placeholder="nama@email.com" />
+            <label for="telp">No. Telepon <span class="req">*</span></label>
+            <input type="tel" id="telp" placeholder="08123456789" />
+            <label for="judul">Judul Agenda <span class="req">*</span></label>
+            <input type="text" id="judul" placeholder="Contoh: Belajar UAS" />
+            <label for="kategori">Kategori <span class="req">*</span></label>
+            <select id="kategori">
+              <option value="">-- Pilih --</option>
+              <option>Perkuliahan</option>
+              <option>Ujian</option>
+              <option>Libur</option>
+              <option>Administrasi</option>
+            </select>
+            <label for="tanggal">Tanggal <span class="req">*</span></label>
+            <input type="date" id="tanggal" />
+            <label for="ket">Keterangan</label>
+            <textarea id="ket" rows="2" maxlength="100"></textarea>
+            <small id="counter">0/100</small>
+            <ul id="errors" class="errors"></ul>
+            <button type="submit" class="btn">Simpan Agenda</button>
+          </form>
+
+          <article>
+            <h3>Daftar Agenda Saya</h3>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>No</th>
+                    <th>Agenda</th>
+                    <th>Kategori</th>
+                    <th>Tanggal</th>
+                    <th>Aksi</th>
+                  </tr>
+                </thead>
+                <tbody id="agendaBody"></tbody>
+              </table>
+            </div>
+            <p id="emptyMsg">Belum ada agenda.</p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer id="kontak" class="site-footer">
+      <div class="container">
+        <p>
+          <strong
+            >Program Studi Sistem Informasi S-1 – Universitas Pamulang Kampus
+            Serang</strong
+          >
+        </p>
+        <p>
+          Jl. Raya Serang-Jakarta, Kalodran, Walantaka, Serang, Banten ·
+          Telp/Hp. 0821 2422 5399
+        </p>
+        <p>&copy; 2026 – UAS Pemrograman Web 1</p>
+      </div>
+    </footer>
+
+    <!-- Modal tambah / edit agenda kampus -->
+    <div id="modal" class="modal" aria-hidden="true">
+      <div class="modal-box" role="dialog" aria-labelledby="modalTitle">
+        <h3 id="modalTitle">Tambah Agenda Kampus</h3>
+        <form id="kampusForm" novalidate>
+          <input type="hidden" id="kId" />
+          <label for="kJudul">Judul Agenda <span class="req">*</span></label>
+          <input
+            type="text"
+            id="kJudul"
+            placeholder="Contoh: Wisuda Periode I"
+          />
+          <label for="kKategori">Kategori <span class="req">*</span></label>
+          <select id="kKategori">
+            <option value="">-- Pilih --</option>
+            <option>Perkuliahan</option>
+            <option>Ujian</option>
+            <option>Libur</option>
+            <option>Administrasi</option>
+          </select>
+          <div class="row2">
+            <div>
+              <label for="kMulai"
+                >Tanggal Mulai <span class="req">*</span></label
+              >
+              <input type="date" id="kMulai" />
+            </div>
+            <div>
+              <label for="kSelesai"
+                >Tanggal Selesai <span class="req">*</span></label
+              >
+              <input type="date" id="kSelesai" />
+            </div>
+          </div>
+          <label for="kKet">Keterangan</label>
+          <textarea id="kKet" rows="3" maxlength="150"></textarea>
+          <ul id="kErrors" class="errors"></ul>
+          <div class="modal-actions">
+            <button type="button" id="btnBatal" class="btn-cancel">
+              Batal
+            </button>
+            <button type="submit" id="btnSimpanK" class="btn-save">
+              Simpan
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <div id="toast" class="toast"></div>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/jquery-app.js"></script>
+  </body>
+</html>

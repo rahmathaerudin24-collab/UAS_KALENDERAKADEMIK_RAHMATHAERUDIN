@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "judul": "Registrasi & Pengisian KRS",
+    "kategori": "Administrasi",
+    "mulai": "2026-09-01",
+    "selesai": "2026-09-12",
+    "keterangan": "Mahasiswa mengisi KRS melalui portal akademik."
+  },
+  {
+    "id": 2,
+    "judul": "Awal Perkuliahan Semester Ganjil",
+    "kategori": "Perkuliahan",
+    "mulai": "2026-09-14",
+    "selesai": "2026-09-14",
+    "keterangan": "Hari pertama perkuliahan tatap muka."
+  },
+  {
+    "id": 3,
+    "judul": "Libur Maulid Nabi Muhammad SAW",
+    "kategori": "Libur",
+    "mulai": "2026-08-25",
+    "selesai": "2026-08-25",
+    "keterangan": "Kegiatan akademik diliburkan."
+  },
+  {
+    "id": 4,
+    "judul": "Ujian Tengah Semester (UTS)",
+    "kategori": "Ujian",
+    "mulai": "2026-10-26",
+    "selesai": "2026-11-06",
+    "keterangan": "UTS dilaksanakan sesuai jadwal program studi."
+  },
+  {
+    "id": 5,
+    "judul": "Batas Pengumpulan Nilai UTS",
+    "kategori": "Administrasi",
+    "mulai": "2026-11-13",
+    "selesai": "2026-11-13",
+    "keterangan": "Dosen menginput nilai UTS ke sistem."
+  },
+  {
+    "id": 6,
+    "judul": "Ujian Akhir Semester (UAS)",
+    "kategori": "Ujian",
+    "mulai": "2026-12-07",
+    "selesai": "2026-12-18",
+    "keterangan": "UAS Semester Ganjil 2026/2027."
+  },
+  {
+    "id": 7,
+    "judul": "Libur Natal",
+    "kategori": "Libur",
+    "mulai": "2026-12-25",
+    "selesai": "2026-12-25",
+    "keterangan": "Libur nasional."
+  },
+  {
+    "id": 8,
+    "judul": "Libur Tahun Baru 2027",
+    "kategori": "Libur",
+    "mulai": "2027-01-01",
+    "selesai": "2027-01-01",
+    "keterangan": "Libur nasional."
+  },
+  {
+    "id": 9,
+    "judul": "Pengumuman Nilai Akhir",
+    "kategori": "Administrasi",
+    "mulai": "2027-01-08",
+    "selesai": "2027-01-08",
+    "keterangan": "Nilai dapat dilihat di portal akademik."
+  },
+  {
+    "id": 10,
+    "judul": "Perkuliahan Semester Genap Dimulai",
+    "kategori": "Perkuliahan",
+    "mulai": "2027-02-22",
+    "selesai": "2027-02-22",
+    "keterangan": "Awal perkuliahan Semester Genap 2026/2027."
+  }
+]
