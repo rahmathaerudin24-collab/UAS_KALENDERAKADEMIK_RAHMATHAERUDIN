@@ -1,6 +1,6 @@
 # Website Informasi Kalender Akademik
 
-- **Nama / NIM:** _(isi nama)_ / _(isi NIM)_
+- **Nama / NIM:** _Rahmathaerudin_ / _(241091700018)_
 - **Nomor Absensi:** 18
 - **Tema:** Website Informasi Kalender Akademik
 - **Mata Kuliah:** Pemrograman Web 1 – UAS Semester Ganjil 2026/2027, Universitas Pamulang Kampus Serang
@@ -37,9 +37,3 @@ AJAX tidak berjalan lewat `file://`. Gunakan salah satu:
 2. `python -m http.server` lalu buka `http://localhost:8000`, atau
 3. Publikasikan lewat **GitHub Pages** (Settings → Pages → branch `main`).
 
-## Tautan
-- Website: _(isi link GitHub Pages)_
-- Video tutorial: _(isi link video)_
-
-## Screenshot
-_(tambahkan screenshot tampilan desktop & mobile)_
