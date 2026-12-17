@@ -1,6 +1,6 @@
 # Website Informasi Kalender Akademik
 
-- **Nama / NIM:** _Rahmathaerudin_ / _(241091700018)_
+- **Nama / NIM:** _Rahmat haerudin_ / _(241091700018)_
 - **Nomor Absensi:** 18
 - **Tema:** Website Informasi Kalender Akademik
 - **Mata Kuliah:** Pemrograman Web 1 – UAS Semester Ganjil 2026/2027, Universitas Pamulang Kampus Serang
