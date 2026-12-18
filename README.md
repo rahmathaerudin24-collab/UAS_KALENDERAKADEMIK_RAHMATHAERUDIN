@@ -20,6 +20,9 @@ Website untuk menampilkan jadwal perkuliahan, ujian, libur akademik, dan agenda 
 ## Teknologi
 HTML5, CSS3, JavaScript, jQuery 3.7.1, AJAX (`$.get`)
 
+**TAUTAN REPOSITORY**
+- GITHUB: https://rahmathaerudin24-collab.github.io/UAS_KALENDERAKADEMIK_RAHMATHAERUDIN/
+- YOUTUBE: https://youtu.be/_V5uzXC_3xg
 ## Struktur Folder
 ```
 kalender-akademik/
